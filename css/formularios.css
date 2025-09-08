@@ -1,0 +1,85 @@
+:root{
+    --bgColor1: #37416C;
+    --bgColor2: #FF7A30;
+    --bgColor3: #757aac;
+    --bgColor4: #0F0E0E;
+    --bgColor5: #468A9A;
+    --color6: #541212;
+    --fontColor1: #E9E3DF;
+    --fontColor2: #000000;
+}
+body {
+    background-image: url('../img/banner.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: var(--fontColor1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* .collapse.navbar-collapse {
+
+} */
+.btn-primary, .nav-item{
+    border: 2px solid var(--bgColor1);
+    border-radius: 25px;
+    color: var(--fontColor1) !important;
+    background-color: var(--bgColor3);
+}
+.btn-primary:hover, .nav-item:hover {
+    background-color: var(--bgColor2);
+    color: var(--fontColor1) !important;
+    font-weight: bold;
+    border-radius: 15px;
+    transition: 0.5s;
+    transform: scale(1.01);
+}
+.navbar-nav{
+    gap: 10px;
+}
+.navbar-brand{
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--fontColor1);
+}
+.navbar-brand:hover{
+    color: var(--bgColor2);
+    border-radius: 15px;
+    transition: 0.5s;
+}
+.navbar{
+    background-color: var(--color6);
+    color: var(--fontColor1);
+    border-bottom: #1f2642 3px solid;
+}
+.formulario {
+    display: flex;
+    background-color: var(--color6);
+    color: var(--fontColor1);
+    padding: 20px;
+    margin: 20px;
+    width: 500px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 35px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+footer {
+    background: #2A7B9B;
+    background: linear-gradient(215deg, rgba(42, 123, 155, 1) 2%, rgba(55, 65, 108, 1) 23%, rgba(55, 65, 108, 1) 40%, rgba(255, 122, 48, 1) 66%, rgba(237, 221, 83, 1) 100%);
+    color: var(--fontColor1);
+    font-weight: bolder;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.3);
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.nav-link.active{
+    font-weight: bold;
+}
